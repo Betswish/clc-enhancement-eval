@@ -1,0 +1,5 @@
+# Sec. 5.2 separability probes, in addition to the top-level requirements.txt (Python >= 3.11; every script imports
+# separability.py, which needs scikit-learn). The fold assignment depends on the scikit-learn version (README.md):
+# 1.9.0 reproduces Table 8 and the Sec. 5.2 text; the submitted Figure 3 was drawn with 1.7.2.
+scikit-learn==1.9.0
+gensim==4.4.0  # Word2Vec

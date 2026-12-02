@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clc"
+version = "0.1.0"
+description = "Shared library of the evaluation of cross-lingual consistency enhancement methods"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [
+    {name = "Jirui Qi"}, {name = "Mingyang Wang"}, {name = "Hinrich Schütze"}, {name = "Raquel Fernández"},
+    {name = "Arianna Bisazza"},
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26"]  # the rest: requirements.txt (GPU stack) and the experiments' requirements files
+
+[tool.setuptools]
+packages = ["clc"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

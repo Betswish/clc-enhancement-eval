@@ -1,0 +1,14 @@
+# Data, results, checkpoints and caches written by the scripts (README.md)
+data/
+results*/
+checkpoints/
+cache/
+figures/
+*.npy
+*.npz
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/

@@ -1,0 +1,23 @@
+# Sec. 5.3 (BLEnD), CPU steps: scoring (score.py) and similarity (similarity.py), in one Python 3.10 environment
+# (pyspark 3.3 and hazm 0.10 do not support newer Python versions); Spark NLP and KoNLPy need Java (paper: Java 11).
+# Response generation (generate.py) uses the GPU stack of the top-level requirements.txt (vLLM).
+# Language tools: the versions of BLEnD's official requirements (github.com/nlee0212/BLEnD), used for the paper.
+pandas==2.2.2
+numpy==1.24.3
+spacy==3.7.4
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.7.1/en_core_web_sm-3.7.1-py3-none-any.whl
+spark-nlp==5.3.3
+pyspark==3.3.1
+jieba==0.42.1
+konlpy==0.6.0
+qalsadi==0.5
+hazm==0.10.0
+nlp_id==0.1.15.0
+cltk==1.3.0
+# + CLTK's Greek model grc_odycy_joint_sm 0.7.0, whose wheel name pip rejects: see README.md (Setup)
+# similarity (BERTScore, bge-m3); a CUDA build of torch makes this step fast
+torch==2.7.1
+transformers==4.55.0
+bert-score==0.3.13
+sentence-transformers==5.1.0
+pytest

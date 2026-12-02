@@ -1,0 +1,22 @@
+# Common path: data (step 0), scoring, inference-time methods, training, tables, figures, tests.
+# Python 3.11 or 3.12 (vLLM 0.10.1.1 supports Python <= 3.12; scikit-learn 1.9.0 of step 4 needs >= 3.11).
+# Also install the shared library: pip install -e .
+# Extras: experiments/4_separability/requirements.txt (Sec. 5.2) and experiments/5_blend/requirements.txt (Sec. 5.3
+# scoring, in its own Python 3.10 environment).
+
+# CPU: data, tables, figures, tests
+numpy>=1.26
+datasets>=3.6
+huggingface_hub>=0.34
+matplotlib>=3.8
+pytest
+
+# GPU: candidate scoring (vLLM), INCLINE and RTV (Hugging Face), training; the versions used for the paper. The
+# checkpoints of MAPO, CALM and bilingual DCO were trained with Transformers 4.57.x, the others with 4.55.0
+# (methods/README.md).
+torch==2.7.1
+transformers==4.55.0
+accelerate==1.10.0
+vllm==0.10.1.1
+# TRL as used for the paper: upstream commit 39faf36a (TRL 0.23.0.dev0); not the trl==0.23.0 release
+trl @ git+https://github.com/huggingface/trl.git@39faf36a91e25d0b333eb9ef3dc9ebd3dd270aa2
